@@ -1,0 +1,11 @@
+{
+  "keys": [
+    {
+      "name": "Test Key",
+      "key_id": "01",
+      "key_hex": "0123456789ABCDEF0123456789ABCDEF",
+      "cipher": "AES-128-CBC",
+      "enabled": true
+    }
+  ]
+}

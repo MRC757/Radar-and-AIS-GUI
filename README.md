@@ -1,9 +1,7 @@
 # Marine Radar GUI Application
 
 Professional ARPA-compliant radar display and control application for maritime radar systems. Follows IMO Resolution A.823(19), IEC 62388, and SN.1/Circ.243/Rev.2 display conventions.
-
 ![RadarGUI](https://github.com/user-attachments/assets/6148ffc1-1e82-459d-bd9e-d485d60d28e6)
-
 ## Features
 
 ### Display Modes (IMO Compliant)
